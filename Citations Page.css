@@ -1,0 +1,73 @@
+body {
+  padding: 25px;
+  margin: 0;
+}
+.title {
+  color: lightblue;
+  font-family: 'Audiowide', cursive;
+  text-align: center;
+  font-size: 125px;
+  margin-top: 0;
+  padding: 20px 40px;
+  border: 0px solid #5C6AC4;
+  border-radius: 10px;
+  display: inline-block;
+  background-color: black;
+  box-shadow:
+    0 0 15px #5C6AC4,
+    0 0 30px #5C6AC4,
+    0 0 50px #5C6AC4;
+  text-shadow:
+    0 0 5px #5C6AC4,
+    0 0 10px #5C6AC4,
+    0 0 20px #5C6AC4,
+    0 0 40px #5C6AC4,
+    0 0 80px #5C6AC4;
+}
+.citations-box {
+    background-color:black;
+    border: 0px solid white;
+    border-radius: 10px;
+    font-family:Audiowide, cursive;
+    color:lightblue;
+    font-size: 30px;
+    padding: 30px 50px;
+      box-shadow:
+    0 0 15px #5C6AC4,
+    0 0 30px #5C6AC4,
+    0 0 50px #5C6AC4;
+  text-shadow:
+    0 0 5px #5C6AC4,
+    0 0 10px #5C6AC4,
+    0 0 20px #5C6AC4,
+    0 0 40px #5C6AC4,
+    0 0 80px #5C6AC4;
+
+}
+.backtohomebutton {
+  font-family: 'Audiowide', cursive;
+  font-size:175px;
+  color:white;
+  background-color: black;
+  padding:30px 30px;
+  border:0px solid white;
+  border-radius:10px;
+  align-items: left;
+  width:100%;
+  text-decoration:none;
+  transition: color 0.3s ease;
+  margin-top:125px;
+  text-shadow:
+    0 0 5px rgb(115, 219, 233),
+    0 0 10px rgb(40, 108, 203),
+    0 0 20px rgb(13, 47, 151),
+    0 0 40px rgb(15, 0, 114);
+    box-shadow:
+    0 0 15px rgb(11, 193, 225),
+    0 0 30px rgb(22, 103, 196),
+    0 0 50px rgb(35, 41, 220),
+    0 0 80px rgb(8, 31, 184);
+}
+.backtohomebutton:hover {
+  color:#5C6AC4
+}
